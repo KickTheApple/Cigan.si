@@ -29,4 +29,22 @@ Sijajte kakor bakreni bisar, saj nanj smo naše ime popisal.
 To je združba ljudi, ki žlebe krasti ljubi.
 Delajte v meri zakona, kajti izpred cigana ni boga.
 
+### 5. Cigan s opremo gre po kremo.
 
+S komor ali s čim cigan dela. Oprema.
+
+```
+- NPM (Package Manager)
+- VUE (Framework)
+- VITE (Dev tool)
+- TypeScript (Language)
+```
+
+### 6. Dober cigan ne prične on začne
+
+Koraki napisani ti se ne bodo zbrisali, vendar ti bodo pot lizali.
+
+```
+npm install -i
+npm run dev
+```
