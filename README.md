@@ -35,8 +35,8 @@ S komor ali s čim cigan dela. Oprema.
 
 ```
 - NPM (Package Manager)
-- VUE (Framework)
 - VITE (Dev tool)
+- VUE (Framework)
 - TypeScript (Language)
 ```
 
@@ -45,6 +45,6 @@ S komor ali s čim cigan dela. Oprema.
 Koraki napisani ti se ne bodo zbrisali, vendar ti bodo pot lizali.
 
 ```
-npm install -i
+npm install
 npm run dev
 ```
